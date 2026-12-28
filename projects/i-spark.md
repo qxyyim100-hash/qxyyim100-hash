@@ -2,7 +2,7 @@
 
 # i-SPARK · Intelligent Secure Parcel Box
 
-**Gold Award** · Diploma final-year project · Politeknik Ungku Omar
+**Gold Award** · Innovation and Creativity Exhibition (ICE II 2025) · Politeknik Ungku Omar
 
 How can someone confirm what arrived while they were away? Our team built a parcel box that combines an automatic alert with a live camera view. I worked on connecting the sensing and camera hardware to the dashboard and Telegram.
 
@@ -21,4 +21,4 @@ A sensor can tell us that the distance changed. The camera helps us see why, pro
 
 For a future version, I would queue events locally during a network outage and send them when the connection returns. I would test that each queued event appears only once and retains its original timestamp.
 
-[Watch our prototype demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7543049317088026625/)
+[Explore the system design and test plan](https://github.com/qxyyim100-hash/qayyim) · [Watch our prototype demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7543049317088026625/)

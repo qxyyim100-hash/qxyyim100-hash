@@ -28,4 +28,4 @@ Our team implemented these rules in the [tree logic](https://github.com/Thundero
 
 Ayiz led project coordination and documentation. Muhammad Farhan handled technical implementation, art, audio, Android builds and testing. I led the game’s creative direction and design.
 
-[Explore the player guide](https://yizzan1.github.io/protect-besut/) · [Team repository](https://github.com/Thunderoar/godottgame)
+[Read my design notes](https://github.com/qxyyim100-hash/gamegodot) · [Explore the player guide](https://yizzan1.github.io/protect-besut/) · [Team repository](https://github.com/Thunderoar/godottgame)

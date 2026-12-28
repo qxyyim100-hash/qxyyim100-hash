@@ -1,27 +1,27 @@
 ![Muhammad Qayyim • Network Operations and IT Support](assets/banner.png)
 
-I study **Computer Network Security** at Universiti Sultan Zainal Abidin (UniSZA) in Malaysia. During five months as a **NOC Analyst & Helpdesk Intern at IX Telecom**, I monitored alerts, tested connections and documented faults in Zoho so the next engineer could pick up the case.
+I’m **Muhammad Qayyim**, a Computer Network Security student at Universiti Sultan Zainal Abidin (UniSZA), Malaysia. I expect to graduate in **2030** and I’m interested in **network operations and IT support**.
 
-One question from that experience inspired me to build a network simulator. **After a repair, how do you know the user is back online?**
+During five months as a **NOC Analyst & Helpdesk Intern at IX Telecom**, I monitored alerts in LibreNMS and Zabbix, checked connectivity and recorded test results in Zoho. I learned to leave the next engineer a clear account of what I’d checked and what still needed attention.
 
-## Network Ops – From Student to Engineer
+[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-qayyim-9b5799391/) · [Read a sample NOC report](projects/network-ops.md) · [Play Network Ops](https://muhammad-qayyim.itch.io/network-ops)
 
-I built a 3D training game with **350 missions** in Unity and C#. In one mission, the Accounts team loses its connection. The player traces a loose cable to the patch panel, reconnects it and tests the path to the gateway. The ticket stays open until all four replies come back.
+## Network Ops · From Student to Engineer
+
+**How do you know a repair worked?** I built a 3D simulator in **Unity and C#** with **350 missions** so students can practise answering that question.
+
+In this scenario, the Accounts floor loses its connection. The player traces a loose cable to a patch panel, reconnects it and tests the path from the client to the gateway. Four replies close the uplink incident. The player’s separate work ticket keeps its original status.
 
 | Before repair · 0 of 4 replies | After testing · 4 of 4 replies |
 | :--- | :--- |
 | [![The simulated Accounts gateway returns no replies](assets/no-reply.png)](projects/network-ops.md) | [![All four replies arrive and the uplink incident closes](assets/verified.png)](projects/network-ops.md) |
 
-**[Walk through the incident](projects/network-ops.md)** · [GitHub releases](https://github.com/qxyyim100-hash/network-ops/releases) · [Trailer and playable beta](https://muhammad-qayyim.itch.io/network-ops)
+[How the simulation verifies a repair](projects/network-ops.md#how-the-simulation-handles-a-repair) · [Game repository and downloads](https://github.com/qxyyim100-hash/network-ops)
 
 ## More projects
 
 | Project | My contribution |
 | :--- | :--- |
-| **[i-SPARK](projects/i-spark.md)** | I helped connect an ESP32-CAM and an ultrasonic sensor to a web dashboard and Telegram. Our smart parcel box earned a **Gold Award** at Politeknik Ungku Omar. |
-| **[RoboPRO](projects/robopro.md)** | With Team NETWARE, I built three educational IoT prototypes, including a tool that recognises selected Malaysian Sign Language hand signs. |
-| **[Protect BESUT](projects/protect-besut.md)** | As Game Director and Creative Lead, I designed the story, mechanics, levels and progression for our three-person team’s Android game. |
-
-I expect to graduate in **2030**. I’m interested in network operations, IT support and network security.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-qayyim-9b5799391/) · [Browse Network Ops on GitHub](https://github.com/qxyyim100-hash/network-ops)
+| **[i-SPARK](projects/i-spark.md)** · IoT | I helped connect an ultrasonic sensor and ESP32-CAM to a web dashboard and Telegram. Our smart parcel box won a **Gold Award** at Politeknik Ungku Omar. [See the system design](https://github.com/qxyyim100-hash/qayyim) |
+| **[RoboPRO](projects/robopro.md)** · IoT | With Team NETWARE, I built three learning tools, including a prototype that recognises selected Malaysian Sign Language hand signs and gives visual feedback. |
+| **[Protect BESUT](projects/protect-besut.md)** · Android | As **Game Director & Creative Lead**, I designed the story, levels and progression for our three-person team’s Godot game. [Design notes](https://github.com/qxyyim100-hash/gamegodot) · [Team source code](https://github.com/Thunderoar/godottgame) |
