@@ -4,7 +4,15 @@ I’m **Muhammad Qayyim**, a Computer Network Security student at Universiti Sul
 
 During five months as a **NOC Analyst & Helpdesk Intern at IX Telecom**, I monitored alerts in LibreNMS and Zabbix, checked connectivity and recorded test results in Zoho. I learned to leave the next engineer a clear account of what I’d checked and what still needed attention.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-qayyim-9b5799391/) · [Read a sample NOC report](projects/network-ops.md) · [Play Network Ops](https://muhammad-qayyim.itch.io/network-ops)
+[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-qayyim-9b5799391/) · [Try the network lab](https://qxyyim100-hash.github.io/network-engineering-lab/) · [Play Network Ops](https://muhammad-qayyim.itch.io/network-ops)
+
+## Network Engineering Lab
+
+**The PC can ping the router. Why won’t the intranet open?** In one of three simulated incidents, the PC has a valid lease but DHCP supplied the wrong default gateway. Comparing two pings reveals the fault.
+
+The lab covers **VLAN trunks, inter-VLAN routing, DHCP and guest access controls**. Each repair is checked against nine expected outcomes, including two requests that should be blocked. You can inspect the configuration, apply a change and export the handover.
+
+[Open the interactive lab](https://qxyyim100-hash.github.io/network-engineering-lab/) · [See the configurations and tests](https://github.com/qxyyim100-hash/network-engineering-lab) · [Read the three incident reports](https://github.com/qxyyim100-hash/network-engineering-lab/blob/main/docs/results.md)
 
 ## Network Ops · From Student to Engineer
 
@@ -16,7 +24,7 @@ In this scenario, the Accounts floor loses its connection. The player traces a l
 | :--- | :--- |
 | [![The simulated Accounts gateway returns no replies](assets/no-reply.png)](projects/network-ops.md) | [![All four replies arrive and the uplink incident closes](assets/verified.png)](projects/network-ops.md) |
 
-[How the simulation verifies a repair](projects/network-ops.md#how-the-simulation-handles-a-repair) · [Game repository and downloads](https://github.com/qxyyim100-hash/network-ops)
+[Read the simulated NOC report](projects/network-ops.md) · [How the simulation verifies a repair](projects/network-ops.md#how-the-simulation-handles-a-repair) · [Game repository and downloads](https://github.com/qxyyim100-hash/network-ops)
 
 ## More projects
 
